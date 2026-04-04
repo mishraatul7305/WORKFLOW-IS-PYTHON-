@@ -1,4 +1,4 @@
-# WORKFLOW-IS-PYTHON- 
+# WORKFLOW-IS-PYTHON- 🤖
 
 🔹 Simple & Professional
 Added n8n AI integration setup
