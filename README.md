@@ -18,3 +18,9 @@ Built initial n8n environment for AI-based workflows
 🤖 Integrated multiple AI models (OpenAI, Google, Azure) in one platform
 ⚙️ Exploring automation with n8n and AI agents
 🔥 Multi-provider AI setup for smarter workflows
+ git init
+git add .
+git commit -m "Added n8n workflow"
+git branch -M main
+git remote add origin https://github.com/your-username/repo-name.git
+git push -u origin main
